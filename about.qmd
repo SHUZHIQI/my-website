@@ -1,0 +1,60 @@
+---
+title: "关于我"
+---
+
+## 个人简介
+
+你好！我是 齐书志。
+
+我热衷于用数据和技术解决实际问题，目前专注于数据分析和软件开发领域。
+
+---
+
+## 教育背景
+
+| 学校 | 专业 | 时间 |
+|------|------|------|
+| 华中农业大学 | 植物营养学 | 2025 – 2028|
+
+---
+
+## 工作经历
+
+### 🏢 公司/机构名称
+**HR** | 2025年至今
+
+- 负责项目的开发与维护
+- 使用 Python / R 进行数据分析与可视化
+- 撰写技术文档和报告
+
+---
+
+## 技能
+
+### 编程语言
+- **Python** — 数据分析、机器学习、脚本自动化
+- **R** — 统计分析、数据可视化（ggplot2）
+- **SQL** — 数据库查询与管理
+
+### 工具与框架
+- Git / GitHub
+- Quarto / R Markdown
+- Pandas, NumPy, Scikit-learn
+- ggplot2, Matplotlib
+
+---
+
+## 联系方式
+
+欢迎与我联系！
+
+- 📧 **邮箱**：[your-email@example.com](mailto:your-email@example.com)
+- 🐙 **GitHub**：[github.com/SHUZHIQI](https://github.com/SHUZHIQI)
+
+---
+
+## 关于本网站
+
+本网站使用 [Quarto](https://quarto.org) 构建，托管于 [GitHub Pages](https://pages.github.com)。
+
+Quarto 是一个基于 Pandoc 的开源出版系统，支持在文档中嵌入 R、Python、Julia 代码及其输出结果。

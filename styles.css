@@ -1,0 +1,85 @@
+/* ===== 全局样式 ===== */
+body {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.8;
+}
+
+/* ===== 导航栏 ===== */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== 标题样式 ===== */
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+h2 {
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 0.4em;
+  margin-top: 2em;
+}
+
+/* ===== 首页个人简介区域 ===== */
+.quarto-about-jolla .about-image {
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== 链接样式 ===== */
+a {
+  color: #2780e3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #1a5fb4;
+}
+
+/* ===== 表格样式 ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+}
+
+table th {
+  background-color: #f0f4f8;
+  font-weight: 600;
+  padding: 10px 14px;
+}
+
+table td {
+  padding: 8px 14px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+/* ===== 代码块 ===== */
+pre {
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+/* ===== 页脚 ===== */
+.nav-footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #e9ecef;
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+/* ===== 卡片效果（用于项目展示）===== */
+.project-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}

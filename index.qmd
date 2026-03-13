@@ -1,0 +1,46 @@
+---
+title: "你好，我是 SHUZHIQI 👋"
+subtitle: "欢迎来到我的个人网站"
+image: assets/avatar.png
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/SHUZHIQI
+    - icon: envelope
+      text: 邮箱
+      href: mailto:your-email@example.com
+---
+
+## 关于我
+
+你好！我是 **SHUZHIQI**，欢迎来到我的个人网站。
+
+这里我会分享我的：
+
+- 🔬 **研究与项目** — 我正在做的有趣工作
+- 📝 **思考与笔记** — 学习过程中的收获
+- 🛠️ **技术探索** — 我使用的工具和技术
+
+---
+
+## 最新动态
+
+### 🚀 网站上线
+我使用 [Quarto](https://quarto.org) 搭建了这个网站，并发布到 GitHub Pages。  
+Quarto 是一个强大的开源技术写作系统，支持 R、Python、Julia 等语言。
+
+---
+
+## 技能与兴趣
+
+```{=html}
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+  <span style="background: #e8f4fd; padding: 6px 14px; border-radius: 20px; font-size: 0.9em;">📊 数据分析</span>
+  <span style="background: #e8f4fd; padding: 6px 14px; border-radius: 20px; font-size: 0.9em;">🐍 Python</span>
+  <span style="background: #e8f4fd; padding: 6px 14px; border-radius: 20px; font-size: 0.9em;">📈 R 语言</span>
+  <span style="background: #e8f4fd; padding: 6px 14px; border-radius: 20px; font-size: 0.9em;">🌐 网页开发</span>
+  <span style="background: #e8f4fd; padding: 6px 14px; border-radius: 20px; font-size: 0.9em;">🤖 机器学习</span>
+</div>
+```

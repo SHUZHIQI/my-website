@@ -1,0 +1,46 @@
+---
+title: "项目"
+---
+
+## 我的项目
+
+以下是我参与或独立完成的部分项目。
+
+---
+
+### 🌱 植物营养数据分析
+
+**描述**：使用 R 语言对植物营养学实验数据进行统计分析与可视化，探究不同施肥方案对作物生长的影响。
+
+**技术栈**：R、ggplot2、tidyverse
+
+**状态**：进行中
+
+---
+
+### 🌐 个人网站
+
+**描述**：使用 Quarto 构建个人学术网站，并通过 GitHub Actions 自动部署到 GitHub Pages。
+
+**技术栈**：Quarto、HTML/CSS、GitHub Actions
+
+**链接**：[查看网站](https://SHUZHIQI.github.io/my-website)
+
+**状态**：✅ 已完成
+
+---
+
+### 📊 数据可视化项目
+
+**描述**：利用 Python（Matplotlib / Seaborn）对公开数据集进行探索性分析，生成交互式图表。
+
+**技术栈**：Python、Pandas、Matplotlib、Seaborn
+
+**状态**：规划中
+
+---
+
+::: {.callout-tip}
+## 想合作？
+如果您对我的项目感兴趣，欢迎通过[邮件](mailto:your-email@example.com)或 [GitHub](https://github.com/SHUZHIQI) 联系我！
+:::
